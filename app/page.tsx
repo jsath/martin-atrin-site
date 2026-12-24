@@ -1,3 +1,5 @@
+import CopyrightYear from "./copyright-year";
+
 const projects = [
   {
     name: "Prezefren",
@@ -191,7 +193,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="py-8 px-6 border-t border-white/5 text-center text-sm text-gray-600">
-        © {new Date().getFullYear()} Martin Atrin. Built with Next.js & Tailwind CSS.
+        © <CopyrightYear /> Martin Atrin. Built with Next.js & Tailwind CSS.
       </footer>
     </main>
   );
